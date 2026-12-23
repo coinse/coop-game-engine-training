@@ -3,6 +3,8 @@
 - **Topic:**
 - **Period:**
 
+<!-- 해당 주차의 Deliverables를 참고하여 간결하게 작성한다. 실습에 해당하지 않는 항목은 생략해도 된다. -->
+
 ## 1. Key Concepts
 
 <!-- 이번 주에 학습한 핵심 개념을 자신의 말로 간단히 정리한다. -->
@@ -32,7 +34,7 @@
 
 ## 4. Results and Analysis
 
-<!-- 측정 결과를 표, 그래프 또는 로그로 정리하고 결과의 원인을 설명한다. -->
+<!-- 관찰 및 측정 결과를 표, 그래프, 스크린샷 또는 로그로 정리하고 결과의 원인을 설명한다. 아래 표는 예시이며 실습 내용에 맞게 변경하거나 생략해도 된다. -->
 
 | Metric | Baseline | Modified |
 | --- | --- | --- |
@@ -40,11 +42,18 @@
 
 - **Findings:**
 - **Interpretation:**
-- **Correctness check:** 변경 전후 기능이 동일하게 유지되는지 확인한 방법 (해당되는 경우)
+- **Correctness check:** 기능이 올바르게 동작하는지 또는 변경 전후 기능이 동일하게 유지되는지 확인한 방법 (해당되는 경우)
 - **Limitations:**
 
-## 5. Questions
+## 5. Discussion Questions
+
+<!-- 해당 주차 README에 제시된 Discussion Questions에 번호별로 답변한다. -->
+
+1. 
+
+## 6. Questions
 
 <!-- 이해하기 어려웠던 내용이나 주간 미팅에서 함께 논의하고 싶은 사항을 적는다. -->
 
 - 
+
