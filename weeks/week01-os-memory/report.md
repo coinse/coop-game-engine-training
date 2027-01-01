@@ -66,7 +66,7 @@ PID: 3292566
 Run cat /proc/3292566/maps in another terminal, then press Enter.
 ```
 
-프로그램이 출력한 각 주소를 아래 `cat /proc/2639174/maps` 결과의 주소 범위와 비교하여 메모리 영역을 판별함.
+프로그램이 출력한 각 주소를 아래 `cat /proc/3292566/maps` 결과의 주소 범위와 비교하여 메모리 영역을 판별함.
 
 ```text
 5651be81c000-5651be81d000 r--p 00000000 00:1f 21906878                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
@@ -115,22 +115,22 @@ ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsysca
 
 | 관찰 대상 | 가상 주소 | 메모리 영역 | 역할 |
 | --- | --- | --- | --- |
-| `original` | `0x7ffd9eb159a0` | Stack | `main`의 원본 배열 시작 위치 |
-| `&key` | `0x7ffd9eb15994` | Stack | 삽입할 값을 저장하는 지역 변수 |
-| `&copy` | `0x7ffd9eb15998` | Stack | 포인터 변수 자체의 위치 |
-| `copy` | `0x5641c6dee020` | Heap | 정렬할 동적 배열의 시작 위치 |
-| `&insertion_sort` | `0x5641aa0b8520` | Code | 정렬 함수의 시작 위치 |
+| `original` | `0x7ffdce23b970` | Stack | `main`의 원본 배열 시작 위치 |
+| `&key` | `0x7ffdce23b964` | Stack | 삽입할 값을 저장하는 지역 변수 |
+| `&copy` | `0x7ffdce23b968` | Stack | 포인터 변수 자체의 위치 |
+| `copy` | `0x5651e3482020` | Heap | 정렬할 동적 배열의 시작 위치 |
+| `&insertion_sort` | `0x5651be81d520` | Code | 정렬 함수의 시작 위치 |
 
 ### Part B
 
-`getpagesize()`의 반환값과 `getconf PAGESIZE`의 결과는 모두 4,096바이트였음. Part A에서 정렬에 사용한 `copy`의 시작 주소는 `0x5641c6dee020`이고 할당 크기는 8,192바이트였음. 이 범위에서 선택한 가상 주소를 페이지 크기로 나눈 몫이 VPN이고 나머지가 Page Offset임.
+`getpagesize()`의 반환값과 `getconf PAGESIZE`의 결과는 모두 4,096바이트였음. Part A에서 정렬에 사용한 `copy`의 시작 주소는 `0x5651e3482020`이고 할당 크기는 8,192바이트였음. 이 범위에서 선택한 가상 주소를 페이지 크기로 나눈 몫이 VPN이고 나머지가 Page Offset임.
 
 | 관찰 대상 | 가상 주소 | VPN (16진수) | Page Offset (바이트) |
 | --- | --- | --- | ---: |
-| `addr_1` | `0x5641c6def001` | `0x5641c6def` | 1 |
-| `addr_2` | `0x5641c6def002` | `0x5641c6def` | 2 |
-| `before_boundary` | `0x5641c6deefff` | `0x5641c6dee` | 4095 |
-| `after_boundary` | `0x5641c6def000` | `0x5641c6def` | 0 |
+| `addr_1` | `0x5651e3483001` | `0x5651e3483` | 1 |
+| `addr_2` | `0x5651e3483002` | `0x5651e3483` | 2 |
+| `before_boundary` | `0x5651e3482fff` | `0x5651e3482` | 4095 |
+| `after_boundary` | `0x5651e3483000` | `0x5651e3483` | 0 |
 
 두 경우 모두 주소 차이는 1바이트임. `addr_1`에서 `addr_2`로 이동할 때는 VPN이 같고 Offset만 1 증가했음. 경계 직전에서 직후로 이동할 때는 VPN이 1 증가하고 Offset이 4095에서 0으로 바뀌었음.
 
