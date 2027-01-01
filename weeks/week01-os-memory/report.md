@@ -69,47 +69,47 @@ Run cat /proc/3292566/maps in another terminal, then press Enter.
 프로그램이 출력한 각 주소를 아래 `cat /proc/2639174/maps` 결과의 주소 범위와 비교하여 메모리 영역을 판별함.
 
 ```text
-5641aa0b7000-5641aa0b8000 r--p 00000000 00:1f 21861710                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
-5641aa0b8000-5641aa0b9000 r-xp 00001000 00:1f 21861710                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
-5641aa0b9000-5641aa0ba000 r--p 00002000 00:1f 21861710                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
-5641aa0ba000-5641aa0bb000 r--p 00002000 00:1f 21861710                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
-5641aa0bb000-5641aa0bc000 rw-p 00003000 00:1f 21861710                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
-5641c6ddc000-5641c6e0f000 rw-p 00000000 00:00 0                          [heap]
-7f4c6fe00000-7f4c6fe24000 r--p 00000000 00:1f 11918113                   /usr/lib/libc.so.6
-7f4c6fe24000-7f4c6ff9f000 r-xp 00024000 00:1f 11918113                   /usr/lib/libc.so.6
-7f4c6ff9f000-7f4c70015000 r--p 0019f000 00:1f 11918113                   /usr/lib/libc.so.6
-7f4c70015000-7f4c70019000 r--p 00214000 00:1f 11918113                   /usr/lib/libc.so.6
-7f4c70019000-7f4c7001b000 rw-p 00218000 00:1f 11918113                   /usr/lib/libc.so.6
-7f4c7001b000-7f4c70023000 rw-p 00000000 00:00 0 
-7f4c701d3000-7f4c701d7000 r--p 00000000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
-7f4c701d7000-7f4c701fa000 r-xp 00004000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
-7f4c701fa000-7f4c701fe000 r--p 00027000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
-7f4c701fe000-7f4c701ff000 r--p 0002b000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
-7f4c701ff000-7f4c70200000 rw-p 0002c000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
-7f4c70200000-7f4c7029a000 r--p 00000000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
-7f4c7029a000-7f4c7041d000 r-xp 0009a000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
-7f4c7041d000-7f4c704bd000 r--p 0021d000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
-7f4c704bd000-7f4c704ce000 r--p 002bc000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
-7f4c704ce000-7f4c704cf000 rw-p 002cd000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
-7f4c704cf000-7f4c704d3000 rw-p 00000000 00:00 0 
-7f4c704f8000-7f4c704fd000 rw-p 00000000 00:00 0 
-7f4c704fd000-7f4c7050d000 r--p 00000000 00:1f 11918123                   /usr/lib/libm.so.6
-7f4c7050d000-7f4c705a9000 r-xp 00010000 00:1f 11918123                   /usr/lib/libm.so.6
-7f4c705a9000-7f4c70632000 r--p 000ac000 00:1f 11918123                   /usr/lib/libm.so.6
-7f4c70632000-7f4c70633000 r--p 00134000 00:1f 11918123                   /usr/lib/libm.so.6
-7f4c70633000-7f4c70634000 rw-p 00135000 00:1f 11918123                   /usr/lib/libm.so.6
-7f4c70634000-7f4c70636000 rw-p 00000000 00:00 0 
-7f4c70636000-7f4c70688000 r--p 00000000 00:1f 12295771                   /etc/ld.so.cache
-7f4c70688000-7f4c7068c000 r--p 00000000 00:00 0                          [vvar]
-7f4c7068c000-7f4c7068e000 r--p 00000000 00:00 0                          [vvar_vclock]
-7f4c7068e000-7f4c70690000 r-xp 00000000 00:00 0                          [vdso]
-7f4c70690000-7f4c70691000 r--p 00000000 00:1f 11918104                   /usr/lib/ld-linux-x86-64.so.2
-7f4c70691000-7f4c706be000 r-xp 00001000 00:1f 11918104                   /usr/lib/ld-linux-x86-64.so.2
-7f4c706be000-7f4c706cd000 r--p 0002e000 00:1f 11918104                   /usr/lib/ld-linux-x86-64.so.2
-7f4c706cd000-7f4c706cf000 r--p 0003d000 00:1f 11918104                   /usr/lib/ld-linux-x86-64.so.2
-7f4c706cf000-7f4c706d0000 rw-p 0003f000 00:1f 11918104                   /usr/lib/ld-linux-x86-64.so.2
-7f4c706d0000-7f4c706d1000 rw-p 00000000 00:00 0 
-7ffd9eaf6000-7ffd9eb18000 rw-p 00000000 00:00 0                          [stack]
+5651be81c000-5651be81d000 r--p 00000000 00:1f 21906878                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
+5651be81d000-5651be81e000 r-xp 00001000 00:1f 21906878                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
+5651be81e000-5651be81f000 r--p 00002000 00:1f 21906878                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
+5651be81f000-5651be820000 r--p 00002000 00:1f 21906878                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
+5651be820000-5651be821000 rw-p 00003000 00:1f 21906878                   /home/yuchan/Git/coop-game-engine-training/weeks/week01-os-memory/build/main
+5651e3470000-5651e34a3000 rw-p 00000000 00:00 0                          [heap]
+7f815d600000-7f815d624000 r--p 00000000 00:1f 12297660                   /usr/lib/libc.so.6
+7f815d624000-7f815d79f000 r-xp 00024000 00:1f 12297660                   /usr/lib/libc.so.6
+7f815d79f000-7f815d815000 r--p 0019f000 00:1f 12297660                   /usr/lib/libc.so.6
+7f815d815000-7f815d819000 r--p 00214000 00:1f 12297660                   /usr/lib/libc.so.6
+7f815d819000-7f815d81b000 rw-p 00218000 00:1f 12297660                   /usr/lib/libc.so.6
+7f815d81b000-7f815d823000 rw-p 00000000 00:00 0
+7f815d8c9000-7f815d8d9000 r--p 00000000 00:1f 12297670                   /usr/lib/libm.so.6
+7f815d8d9000-7f815d975000 r-xp 00010000 00:1f 12297670                   /usr/lib/libm.so.6
+7f815d975000-7f815d9fe000 r--p 000ac000 00:1f 12297670                   /usr/lib/libm.so.6
+7f815d9fe000-7f815d9ff000 r--p 00134000 00:1f 12297670                   /usr/lib/libm.so.6
+7f815d9ff000-7f815da00000 rw-p 00135000 00:1f 12297670                   /usr/lib/libm.so.6
+7f815da00000-7f815da9a000 r--p 00000000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
+7f815da9a000-7f815dc1d000 r-xp 0009a000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
+7f815dc1d000-7f815dcbd000 r--p 0021d000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
+7f815dcbd000-7f815dcce000 r--p 002bc000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
+7f815dcce000-7f815dccf000 rw-p 002cd000 00:1f 10010903                   /usr/lib/libstdc++.so.6.0.36
+7f815dccf000-7f815dcd3000 rw-p 00000000 00:00 0
+7f815dcd7000-7f815dcdc000 rw-p 00000000 00:00 0
+7f815dcdc000-7f815dce0000 r--p 00000000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
+7f815dce0000-7f815dd03000 r-xp 00004000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
+7f815dd03000-7f815dd07000 r--p 00027000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
+7f815dd07000-7f815dd08000 r--p 0002b000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
+7f815dd08000-7f815dd09000 rw-p 0002c000 00:1f 10010895                   /usr/lib/libgcc_s.so.1
+7f815dd09000-7f815dd0b000 rw-p 00000000 00:00 0
+7f815dd0b000-7f815dd5d000 r--p 00000000 00:1f 12453711                   /etc/ld.so.cache
+7f815dd5d000-7f815dd61000 r--p 00000000 00:00 0                          [vvar]
+7f815dd61000-7f815dd63000 r--p 00000000 00:00 0                          [vvar_vclock]
+7f815dd63000-7f815dd65000 r-xp 00000000 00:00 0                          [vdso]
+7f815dd65000-7f815dd66000 r--p 00000000 00:1f 12297651                   /usr/lib/ld-linux-x86-64.so.2
+7f815dd66000-7f815dd93000 r-xp 00001000 00:1f 12297651                   /usr/lib/ld-linux-x86-64.so.2
+7f815dd93000-7f815dda2000 r--p 0002e000 00:1f 12297651                   /usr/lib/ld-linux-x86-64.so.2
+7f815dda2000-7f815dda4000 r--p 0003d000 00:1f 12297651                   /usr/lib/ld-linux-x86-64.so.2
+7f815dda4000-7f815dda5000 rw-p 0003f000 00:1f 12297651                   /usr/lib/ld-linux-x86-64.so.2
+7f815dda5000-7f815dda6000 rw-p 00000000 00:00 0
+7ffdce21d000-7ffdce23f000 rw-p 00000000 00:00 0                          [stack]
 ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
 ```
 
