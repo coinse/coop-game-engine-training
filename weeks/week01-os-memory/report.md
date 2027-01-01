@@ -47,6 +47,25 @@
 
 정렬 전 `copy`의 값은 원본 배열의 초기값과 같았고, 정렬 후에는 README의 예상 출력과 일치하였음.
 
+프로그램의 출력:
+```text
+Before: 7 3 9 1 5 3 8 2
+Key: 0x7ffdce23b964
+After: 1 2 3 3 5 7 8 9
+Original: 0x7ffdce23b970
+Pointer (&copy): 0x7ffdce23b968
+Copied (copy): 0x5651e3482020
+Function: 0x5651be81d520
+Page size: 4096 bytes
+Allocation size (copy): 8192 bytes
+addr_1	VA: 0x5651e3483001, VPN: 0x5651e3483, PO: 0x1
+addr_2	VA: 0x5651e3483002, VPN: 0x5651e3483, PO: 0x2
+before	VA: 0x5651e3482fff, VPN: 0x5651e3482, PO: 0xfff
+after	VA: 0x5651e3483000, VPN: 0x5651e3483, PO: 0x0
+PID: 3292566
+Run cat /proc/3292566/maps in another terminal, then press Enter.
+```
+
 프로그램이 출력한 각 주소를 아래 `cat /proc/2639174/maps` 결과의 주소 범위와 비교하여 메모리 영역을 판별함.
 
 ```text
